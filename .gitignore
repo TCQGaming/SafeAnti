@@ -1,0 +1,6 @@
+.vs/
+*.pch
+*.exe
+*.pdb
+*.obj
+Release/
